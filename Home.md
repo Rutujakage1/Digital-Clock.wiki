@@ -1,6 +1,5 @@
-Welcome to the Project :
-
-                 ##  Digital Clock 
+### Welcome to the Project :
+##  Digital Clock 
 Branch : Electronics and Communication Engineering
 Team Members are:
 |Sl.No| Name|Roll No.|
