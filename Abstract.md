@@ -1,1 +1,2 @@
-e
+## Digital Clock
+A  digital clock or  digital watch is one in which the hours, minutes, and  seconds are indicated by digits, rather than by hands on a dial as in analogue clock.Digital clocks display have hour sequence option as  24-hour format and 12-hour format.Designed here is a 12-hour format clock.
