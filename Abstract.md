@@ -10,10 +10,11 @@ The entire has 3 sections:
 2. Minute section
 3. Hour section 
 
-Assembling these three  sections gives  the Digital Clock.
- SECONDS' ones, MINUTES' ones and HOURS' ones are divide by 10.
- SECONDS' tens and MINUTES' tens are divide by 6.
- HOURS' ones is divide by 2.
+Assembling these three  sections gives the Digital Clock.
+Here in the implementation:
+SECONDS' ones, MINUTES' ones and HOURS' ones are divide by 10.
+SECONDS' tens and MINUTES' tens are divide by 6.
+HOURS' ones is divide by 2.
 
 The output of the HOURS' tens digit is connected to an AND gate that will reset the counter to 00 when 12 is counted.
 The clock source will depend on the designer. It can be a 60hz from the powerline, 555 astable mode, crystal oscillator or any oscillators.
