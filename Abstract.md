@@ -9,6 +9,7 @@ The entire has 3 sections:
 1. Second section
 2. Minute section
 3. Hour section 
+
 Assembling these three  sections gives  the Digital Clock.
  SECONDS' ones, MINUTES' ones and HOURS' ones are divide by 10.
  SECONDS' tens and MINUTES' tens are divide by 6.
